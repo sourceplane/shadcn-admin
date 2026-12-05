@@ -210,8 +210,8 @@ export const actionItems = [
 export const recentLeadsData = [
   {
     id: "L-1012",
-    name: "Guillermo Rauch",
-    company: "Vercel",
+    name: "Amara Okafor",
+    company: "Northwind Labs",
     status: "Qualified",
     source: "Website",
     lastActivity: "30m ago",
